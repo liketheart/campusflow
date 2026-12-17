@@ -10,7 +10,7 @@
 
   const USERS = [
     { email: 'akshath@gmail.com', password: '12345', role: 'student', name: 'Akshath kumar', meta: 'MR 1st Year' },
-    { email: 'priyarao@gmail.com', password: '12345', role: 'admin', name: 'Dr. Priya Rao', meta: 'Campus Services Desk' },
+    { email: 'sir@gmail.com', password: '123', role: 'admin', name: 'SIR', meta: 'Campus Services Desk' },
   ];
 
   const DEPARTMENTS = ['Admin Office', 'Lab Tech', 'Maintenance', 'HOD'];
